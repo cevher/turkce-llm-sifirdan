@@ -17,7 +17,7 @@ Türkçe eklemeli bir dildir: `evlerimizden` tek kelimedir ama içinde dört ayr
 
 Kurallar basit: kodu kendin yazarsın, kontrol hücreleri seni doğrular, çözüme ancak gerçekten takılınca bakarsın, her dersin sonundaki "Anladın mı?" sorularını yanıtlamadan ilerlemezsin.
 
-Kurulum için: **[KURULUM.md](KURULUM.md)** (Windows + RTX 5070 Ti ve Colab).
+Kurulum için: **[KURULUM.md](KURULUM.md)** (WSL2 Ubuntu + RTX 5070 Ti ve Colab).
 
 ## Yol haritası
 
@@ -28,7 +28,7 @@ Günde 2 saat varsayımıyla. Süreler tahmindir, anlamak hızdan önce gelir.
 | **0** | Temeller: bigram, MLP, geri yayılım, attention, küçük GPT (nanoGPT tarzı) | Karakter seviyesinde çalışan küçük bir Türkçe GPT | 5-6 hafta |
 | **1** | Tokenizer: BPE'yi sıfırdan yaz, Türkçe morfolojiyle karşılaştır | Kendi Türkçe tokenizer'ın ve ölçüm raporu. **Araştırmanın çekirdeği.** | 4 hafta |
 | **2** | Veri: Türkçe web/Wikipedia derleme, temizleme, tekilleştirme | Temiz, belgelenmiş bir ön eğitim veri seti | 3 hafta |
-| **3** | Ön eğitim: 50-125M parametre, RTX 5070 Ti üzerinde | Hugging Face'e yüklenmiş ilk Türkçe temel model | 4-5 hafta |
+| **3** | Ön eğitim: 50-125M parametre, RTX 5070 Ti (WSL2) üzerinde | Hugging Face'e yüklenmiş ilk Türkçe temel model | 4-5 hafta |
 | **4** | Değerlendirme: perplexity, Türkçe benchmark'lar, hata analizi | Modelin neyi bilip neyi bilmediğinin raporu | 2 hafta |
 | **5** | Son eğitim: SFT, DPO, GRPO (reasoning) | Uyarlanmış açık bir modelde (ör. Qwen) talimat takibi ve akıl yürütme | 5-6 hafta |
 | **6** | Yazım: makale veya teknik rapor | SCI / TRDizin makalesi ya da kapsamlı bir yazı | açık uçlu |
