@@ -1,0 +1,6 @@
+# Önce PyTorch'u KURULUM.md'deki komutla ayrıca kur (CUDA 13.2 sürümü).
+# Bu dosya torch içermiyor, çünkü burada yazılırsa pip CUDA'sız sürümü çekebilir.
+numpy>=2.0
+matplotlib>=3.9
+jupyterlab>=4.2
+ipykernel>=6.29
