@@ -26,6 +26,8 @@ Kodlar **hazır ve çalışır halde** gelir. Amaç kodu ezberden yazmak değil,
 | ✏️ **Doldur** | En fazla 1 satırı düzelt ya da tamamla. Altındaki kontrol hücresi doğruluğunu söyler. |
 | 🐞 **Hatayı bul** | Hata mesajı vermeyen ama yanlış sonuç üreten bir kodu incele. Yapay zekânın yazdığı kodu denetlemek için en önemli beceri. |
 
+**Anlatım kuralı:** Yeni kavramlar teker teker gelir. Her terim ilk geçtiği yerde kalın yazılır, gündelik dille ve küçük, elle sayılabilir bir örnekle açıklanır. Bir tablonun sütunları tablodan önce tanıtılır.
+
 Cevaplar her sınamanın altında kapalı kutularda durur. `cozum.ipynb` ✏️ sınamalarının çözümlerini ve sondaki **"Anladın mı?"** sorularının cevap anahtarını içerir. Bu 5 soruyu kendi cümlelerinle cevaplayamadan sonraki derse geçme; cevaplarını `notlar/` altına yaz.
 
 Kurulum için: **[KURULUM.md](KURULUM.md)** (WSL2 Ubuntu + RTX 5070 Ti ve Colab).
