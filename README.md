@@ -49,6 +49,7 @@ Günde 2 saat varsayımıyla. Süreler tahmindir, anlamak hızdan önce gelir.
 | # | Ders | Konu |
 | --- | --- | --- |
 | 00 | [Bigram dil modeli](dersler/00_bigram/) | Türkçe `lower()` tuzağı, sayarak ve eğiterek bigram, kayıp ve perplexity, öğrenme hızı, ünlü uyumu |
+| 01 | [MLP dil modeli](dersler/01_mlp/) | Embedding, gizli katman, mini-batch, ilk kayıp kontrolü, sayma tablosuyla yarış, ünlü uyumu testi, ezber |
 
 ## Lisans
 
