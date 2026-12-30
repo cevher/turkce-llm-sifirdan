@@ -10,12 +10,23 @@ Türkçe eklemeli bir dildir: `evlerimizden` tek kelimedir ama içinde dört ayr
 
 | Klasör | İçerik |
 | --- | --- |
-| `dersler/` | Jupyter defterleri. Her derste `ders.ipynb` (boşluklu, `# TODO`) ve `cozum.ipynb` var. |
+| `dersler/` | Jupyter defterleri. Her derste `ders.ipynb` (çalışır kod + sınamalar) ve `cozum.ipynb` var. |
 | `src/` | Oturan kavramların temiz `.py` hali. Bir kavramı derste kendin yazdıktan sonra buraya taşırsın. |
 | `notlar/` | Kendi notların, sorular, okuma özetleri. |
 | `veri/` | İndirilen büyük veri setleri. Git'e girmez. |
 
-Kurallar basit: kodu kendin yazarsın, kontrol hücreleri seni doğrular, çözüme ancak gerçekten takılınca bakarsın, her dersin sonundaki "Anladın mı?" sorularını yanıtlamadan ilerlemezsin.
+### Ders formatı
+
+Kodlar **hazır ve çalışır halde** gelir. Amaç kodu ezberden yazmak değil, ne yaptığını anlamak ve yanlış olduğunda fark edebilmek. Her derste şu sınamalar var:
+
+| İşaret | Ne yapacaksın |
+| --- | --- |
+| 🔮 **Tahmin et** | Hücreyi çalıştırmadan önce sonucu tahmin et, sonra karşılaştır. |
+| 🔧 **Değiştir** | Bir sayıyı ya da ayarı değiştir, sonucu yorumla. |
+| ✏️ **Doldur** | En fazla 1 satırı düzelt ya da tamamla. Altındaki kontrol hücresi doğruluğunu söyler. |
+| 🐞 **Hatayı bul** | Hata mesajı vermeyen ama yanlış sonuç üreten bir kodu incele. Yapay zekânın yazdığı kodu denetlemek için en önemli beceri. |
+
+Cevaplar her sınamanın altında kapalı kutularda durur. `cozum.ipynb` ✏️ sınamalarının çözümlerini ve sondaki **"Anladın mı?"** sorularının cevap anahtarını içerir. Bu 5 soruyu kendi cümlelerinle cevaplayamadan sonraki derse geçme; cevaplarını `notlar/` altına yaz.
 
 Kurulum için: **[KURULUM.md](KURULUM.md)** (WSL2 Ubuntu + RTX 5070 Ti ve Colab).
 
@@ -37,7 +48,7 @@ Günde 2 saat varsayımıyla. Süreler tahmindir, anlamak hızdan önce gelir.
 
 | # | Ders | Konu |
 | --- | --- | --- |
-| 00 | [Bigram dil modeli](dersler/00_bigram/) | Türkçe `lower()` tuzağı, sayarak ve eğiterek bigram, kayıp ve perplexity, ünlü uyumu |
+| 00 | [Bigram dil modeli](dersler/00_bigram/) | Türkçe `lower()` tuzağı, sayarak ve eğiterek bigram, kayıp ve perplexity, öğrenme hızı, ünlü uyumu |
 
 ## Lisans
 
