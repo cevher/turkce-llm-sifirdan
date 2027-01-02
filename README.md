@@ -26,6 +26,8 @@ Kodlar **hazır ve çalışır halde** gelir. Amaç kodu ezberden yazmak değil,
 | ✏️ **Doldur** | En fazla 1 satırı düzelt ya da tamamla. Altındaki kontrol hücresi doğruluğunu söyler. |
 | 🐞 **Hatayı bul** | Hata mesajı vermeyen ama yanlış sonuç üreten bir kodu incele. Yapay zekânın yazdığı kodu denetlemek için en önemli beceri. |
 
+**Her ders öncekinin özetiyle başlar:** önceki derste ne yaptığımız, hangi sonuca vardığımız ve kullandığımız terimlerin birer cümlelik hatırlatması.
+
 **Anlatım kuralı:** Yeni kavramlar teker teker gelir. Her terim ilk geçtiği yerde kalın yazılır, gündelik dille ve küçük, elle sayılabilir bir örnekle açıklanır. Bir tablonun sütunları tablodan önce tanıtılır.
 
 Cevaplar her sınamanın altında kapalı kutularda durur. `cozum.ipynb` ✏️ sınamalarının çözümlerini ve sondaki **"Anladın mı?"** sorularının cevap anahtarını içerir. Bu 5 soruyu kendi cümlelerinle cevaplayamadan sonraki derse geçme; cevaplarını `notlar/` altına yaz.
@@ -52,6 +54,7 @@ Günde 2 saat varsayımıyla. Süreler tahmindir, anlamak hızdan önce gelir.
 | --- | --- | --- |
 | 00 | [Bigram dil modeli](dersler/00_bigram/) | Türkçe `lower()` tuzağı, sayarak ve eğiterek bigram, kayıp ve perplexity, öğrenme hızı, ünlü uyumu |
 | 01 | [MLP dil modeli](dersler/01_mlp/) | Embedding, gizli katman, mini-batch, ilk kayıp kontrolü, sayma tablosuyla yarış, ünlü uyumu testi, ezber |
+| 02 | [Ağın içi](dersler/02_agin_ici/) | Gradyan ve geri yayılım (elle), doymuş tanh, başlangıç ölçeği (`5/3`), 10 katmanlı ağda sönen sinyal, az geçen harfler |
 
 ## Lisans
 
